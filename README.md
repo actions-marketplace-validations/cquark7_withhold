@@ -313,7 +313,7 @@ To make agents productive out of the box without bloating `AGENTS.md`:
   ```
   Same pattern for Python, Go, or Rust task runners (`withhold run -p test pytest`, `withhold run -p test go test ./...`).
 - **Use a `proxy_only` profile for live APIs:** `withhold run -p agent <cmd>` proxies approved HTTP endpoints while keeping databases and non-HTTP secrets on fake values.
-- **Install the bundled [Agent Skill](skills/withhold/SKILL.md):** Loads on demand so agents know how to declare new vars in `withhold.toml`, handle `[WITHHELD]` / `403` proxy errors, and hand off `withhold set` / `withhold trust` to you.
+- **Install the bundled [Agent Skill](skills/withhold/SKILL.md) (`npx skills add cquark7/withhold`):** Loads on demand so agents know how to declare new vars in `withhold.toml`, handle `[WITHHELD]` / `403` proxy errors, and hand off `withhold set` / `withhold trust` to you.
 
 ### MCP server secret rescue
 
